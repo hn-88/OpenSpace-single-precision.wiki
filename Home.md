@@ -4,5 +4,6 @@ This repo contains unofficial builds of [OpenSpace](https://github.com/OpenSpace
 
 2. [Strategy for current builds](https://github.com/hn-88/OpenSpace-single-precision/wiki/2.-Strategy-for-current-builds)
 
-3. [About accuracy loss due to single-precision](https://github.com/hn-88/OpenSpace-single-precision/wiki/Accuracy-loss-tests) 
+3. [About accuracy loss due to single-precision](https://github.com/hn-88/OpenSpace-single-precision/wiki/3.-Accuracy-loss-tests) 
+
 
